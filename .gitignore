@@ -1,0 +1,16 @@
+# Runtime / build artifacts
+node_modules/
+dist-ssr/
+*.local
+__pycache__/
+*.pyc
+
+# Runtime outputs (created by the app during use)
+web-dashboard/data/results/
+web-dashboard/data/state/audit.db
+uploads/*
+!uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/

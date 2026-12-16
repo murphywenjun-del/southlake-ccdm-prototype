@@ -1,0 +1,136 @@
+{
+ "_generated_by": "scripts/doc-registry.ts — do not edit by hand; run `npm run registry:export`",
+ "demo_today": "2026-10-15",
+ "documents": [
+  {
+   "num": 1,
+   "name": "NDA — Standard Compliant",
+   "type": "NDA",
+   "expiryDate": "2029-03-15",
+   "retentionYears": 7,
+   "confidentiality": "public",
+   "sourceFile": "research/contracts/01_NDA_Standard_Compliant_2024.md",
+   "archiveFile": "NDA_Standard_Compliant_2024.md"
+  },
+  {
+   "num": 2,
+   "name": "MOU — Missing VP Signatures",
+   "type": "MOU",
+   "expiryDate": "2026-05-31",
+   "retentionYears": 7,
+   "confidentiality": "internal",
+   "sourceFile": "research/contracts/02_MOU_Missing_Second_Signature_2024.md",
+   "archiveFile": "MOU_Missing_Second_Signature_2024.md"
+  },
+  {
+   "num": 3,
+   "name": "Procurement — HealthIT Service Agreement",
+   "type": "Procurement",
+   "expiryDate": "2025-12-31",
+   "retentionYears": 7,
+   "confidentiality": "confidential",
+   "sourceFile": "research/contracts/03_Procurement_HealthIT_Service_Agreement_2023.md",
+   "archiveFile": "Procurement_HealthIT_Service_Agreement_2023.md"
+  },
+  {
+   "num": 4,
+   "name": "Data Sharing — Provider DSA",
+   "type": "Data_Sharing",
+   "expiryDate": "2025-12-31",
+   "retentionYears": 7,
+   "confidentiality": "restricted",
+   "sourceFile": "research/contracts/04_DSA_Provider_Data_Sharing_2024.md",
+   "archiveFile": "DSA_Provider_Data_Sharing_2024.md"
+  },
+  {
+   "num": 5,
+   "name": "NDA — Expired Vendor Agreement",
+   "type": "NDA",
+   "expiryDate": "2024-02-14",
+   "retentionYears": 7,
+   "confidentiality": "internal",
+   "sourceFile": "research/contracts/05_NDA_Old_Vendor_2022.md",
+   "archiveFile": "NDA_Old_Vendor_2022.md"
+  },
+  {
+   "num": 6,
+   "name": "Procurement — Security Services",
+   "type": "Procurement",
+   "expiryDate": "2025-03-31",
+   "retentionYears": 7,
+   "confidentiality": "confidential",
+   "sourceFile": "research/contracts/06_Procurement_Security_Services_2024.md",
+   "archiveFile": "Procurement_Security_Services_2024.md"
+  },
+  {
+   "num": 7,
+   "name": "MOU — Duplicate/Conflicting Versions",
+   "type": "MOU",
+   "expiryDate": "2025-07-31",
+   "retentionYears": 7,
+   "confidentiality": "internal",
+   "sourceFile": "research/contracts/07_MOU_Partnership_Duplicate_Versions.md",
+   "archiveFile": "MOU_Partnership_Duplicate_Versions_2024.md"
+  },
+  {
+   "num": 8,
+   "name": "Procurement — Legacy IT (Low-Quality Scan)",
+   "type": "Procurement",
+   "expiryDate": "2022-03-01",
+   "retentionYears": 3,
+   "confidentiality": "confidential",
+   "sourceFile": "research/contracts/08_Legacy_IT_Contract_2019_Scan.md",
+   "archiveFile": "Legacy_IT_Contract_2019_Scan.md"
+  },
+  {
+   "num": 9,
+   "name": "IT Master Services — Cloud Infrastructure",
+   "type": "Procurement",
+   "expiryDate": "2027-05-31",
+   "retentionYears": 7,
+   "confidentiality": "confidential",
+   "sourceFile": "research/contracts/09_IT_Master_Services_Agreement_2024.md",
+   "archiveFile": "IT_Master_Services_Agreement_2024.md"
+  },
+  {
+   "num": 10,
+   "name": "Health DSA — Regional Hospital (with Amendment)",
+   "type": "Data_Sharing",
+   "expiryDate": "2026-08-01",
+   "retentionYears": 7,
+   "confidentiality": "restricted",
+   "sourceFile": "research/contracts/10_Health_Data_Sharing_Services_2024.md",
+   "archiveFile": "Health_Data_Sharing_Services_2024.md"
+  },
+  {
+   "num": 11,
+   "name": "DSA Amendment No.1 — Extended Retention + ICD-10",
+   "type": "Data_Sharing",
+   "expiryDate": "2027-01-01",
+   "retentionYears": 10,
+   "confidentiality": "restricted",
+   "sourceFile": "research/contracts/11_DSA_Amendment_No1_Extended_Retention_2026.md",
+   "archiveFile": "DSA_Amendment_No1_Extended_Retention_2026.md"
+  },
+  {
+   "num": 12,
+   "name": "NDA — Fully Compliant (Test)",
+   "type": "NDA",
+   "expiryDate": "2030-01-15",
+   "retentionYears": 7,
+   "confidentiality": "public",
+   "sourceFile": "research/contracts/12_NDA_Clean_Compliant_2025.md",
+   "archiveFile": null
+  },
+  {
+   "num": 13,
+   "name": "Data Sharing — Fully Compliant (Test)",
+   "type": "Data_Sharing",
+   "expiryDate": "2028-03-01",
+   "retentionYears": 7,
+   "confidentiality": "public",
+   "sourceFile": "research/contracts/13_DSA_Clean_Compliant_2025.md",
+   "archiveFile": null
+  }
+ ]
+}
