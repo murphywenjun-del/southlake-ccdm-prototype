@@ -6280,7 +6280,7 @@ function App() {
       .catch(() => { setArchCheck({ loading: false, data: null }); show('Archive check offline — start the API server (port 8000)', 'warn') })
   }
 
-  // ── v45.33 · G5 — shared handoff record on the hospital server ("把数据放到服务器里") ──
+  // ── v45.33 · G5 — shared handoff record on the hospital server ("put the data on the server") ──
   // Resolutions / cross-ref completions / defers (+ reasons) / notes / activity feed sync
   // to one server-side file so the next employee — different browser or machine — opens
   // the system to the same record. localStorage stays the fast offline path; the server
@@ -6743,7 +6743,7 @@ function App() {
             <button
               onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
               className="hidden lg:block w-7 h-7 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 hover:text-teal-600 hover:border-teal-300 transition text-xs font-bold mb-4"
-              title={sidebarCollapsed ? "展开 Settings" : "收起 Settings"}
+              title={sidebarCollapsed ? "Expand Settings" : "Collapse Settings"}
             >
               {sidebarCollapsed ? '»' : '«'}
             </button>

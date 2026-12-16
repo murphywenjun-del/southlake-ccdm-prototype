@@ -311,7 +311,7 @@ export const SOUTHLAKE_RISK_TAXONOMY: Record<string, string[]> = {
   'Community Health': ['Chronic disease management', 'Demographics', 'Emergency medical services', 'Immunization', 'Prenatal care', 'Primary care'],
 }
 
-// Contract-flag field → client taxonomy classification (item 3: 按内部标准调整分类方式)
+// Contract-flag field → client taxonomy classification (adjusted to the internal standard)
 const FLAG_TO_HIROC: Record<string, [string, string]> = {
   signatories: ['Leadership', 'Governance'],
   expiry_date: ['Financial', 'Contracts'],
